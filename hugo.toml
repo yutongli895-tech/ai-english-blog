@@ -1,0 +1,47 @@
+baseURL = 'https://aiyingyu.de5.net/'
+theme = "PaperMod"
+languageCode = 'zh-cn'
+title = 'AI赋能英语教学资源建设'
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true  # 允许渲染自定义 HTML 样式
+
+[params]
+    # 英语学科感背景图：全球连接与科技意象
+    backgroundUrl = "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80"
+    
+    env = "production"
+    title = "AI 英语教学"
+    description = "探索人工智能在英语听说读写与跨文化交流中的创新应用"
+    
+    ShowReadingTime = true
+    ShowCodeCopyButtons = true
+    ShowToc = true
+
+    # 首页专家模式
+    [params.profileMode]
+        enabled = true
+        title = "AI 赋能英语教学资源建设"
+        subtitle = "「 Global Vision · AI Assisted 」<br/><span class='en-subtitle'>Intelligent Pedagogy · Language Innovation</span>"
+        [[params.profileMode.buttons]]
+            name = "📚 Resource Library"
+            url = "/posts"
+        [[params.profileMode.buttons]]
+            name = "🌍 About Project"
+            url = "/about"
+
+# 菜单配置
+[[menu.main]]
+    name = "首页"
+    url = "/"
+    weight = 10
+[[menu.main]]
+    name = "教学资源"
+    url = "/posts"
+    weight = 20
+[[menu.main]]
+    name = "课题简介"
+    url = "/about"
+    weight = 30
